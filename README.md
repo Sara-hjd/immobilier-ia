@@ -232,7 +232,7 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 
 **Sara Hajdaoui**
 - GitHub: [@Sara-hjd](https://github.com/Sara-hjd)
-- Portfolio: [github.com/Sara-hjd/immobilier-ia](https://github.com/Sara-hjd/immobilier-ia)
+- LinkedIn: [linkedin.com/in/sara-hajdaoui](https://linkedin.com/in/sara-hajdaoui)
 
 ## 🙏 Acknowledgments
 
