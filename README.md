@@ -4,6 +4,7 @@
 
 **Intelligent Real Estate Analysis Platform for the Moroccan Market**
 
+[![CI](https://github.com/Sara-hjd/immobilier-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/Sara-hjd/immobilier-ia/actions/workflows/ci.yml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-19.2.5-61DAFB?style=flat-square&logo=react)](https://react.dev)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Async-336791?style=flat-square&logo=postgresql)](https://www.postgresql.org)
