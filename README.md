@@ -240,6 +240,18 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 - mubawab.ma as the data source for Moroccan real estate listings
 - The open-source community for the excellent tools and libraries used
 
+## 🤝 Data Ethics & Scraping
+
+This project uses web scraping to collect real estate data from mubawab.ma for educational and research purposes. We follow ethical scraping practices:
+
+- **Rate Limiting**: Requests are throttled to avoid overloading the target server
+- **robots.txt Compliance**: We respect the site's robots.txt directives
+- **Non-Commercial Use**: Data is used solely for educational purposes and portfolio demonstration
+- **Data Freshness**: Scraping is performed periodically, not in real-time, to minimize impact
+- **Attribution**: We clearly acknowledge mubawab.ma as the data source
+
+This project does not compete with the original service and is intended to demonstrate technical skills in AI/ML and full-stack development.
+
 ---
 
 <div align="center">
