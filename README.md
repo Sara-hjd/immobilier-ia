@@ -253,6 +253,29 @@ This project uses web scraping to collect real estate data from mubawab.ma for e
 
 This project does not compete with the original service and is intended to demonstrate technical skills in AI/ML and full-stack development.
 
+## 🔮 Limitations & Future Work
+
+### Current Limitations
+
+- **Single Data Source**: Currently relies only on mubawab.ma for property data, which limits market coverage and introduces potential bias
+- **No LLM Caching**: Each AI analysis makes fresh API calls to Groq, which can be slow and costly for high-volume usage
+- **No Model Fine-tuning**: Uses a general-purpose LLM (llama-3.3-70b) without fine-tuning for real estate domain knowledge
+- **Sequential Agent Pipeline**: Agents run sequentially rather than in parallel, increasing total analysis time (~5-10s per property)
+- **No Real-time Updates**: Property data is scraped periodically, not in real-time, which may lead to stale listings
+- **Limited Moroccan Context**: While the system includes Moroccan tax rules and acquisition costs, it could be enhanced with more local market factors
+
+### Future Improvements
+
+- **Multi-source Data Integration**: Add scrapers for other Moroccan real estate platforms (avito.ma, tayara.ma) to improve market coverage
+- **LLM Response Caching**: Implement Redis or in-memory caching for LLM responses to reduce API costs and latency
+- **Domain-specific Fine-tuning**: Fine-tune a smaller LLM on real estate data for faster, more accurate analyses
+- **Parallel Agent Execution**: Refactor the orchestration pipeline to run agents in parallel where dependencies allow
+- **Real-time Data Pipeline**: Implement webhooks or streaming updates for near real-time property data
+- **Vector Database**: Replace in-memory embeddings with a dedicated vector database (Pinecone, Weaviate) for better scalability
+- **Advanced Analytics**: Add time-series analysis for price trends, neighborhood gentrification detection, and investment opportunity scoring
+- **Mobile App**: Develop a React Native mobile application for on-the-go property analysis
+- **Multi-language Support**: Add Arabic and French language support for better accessibility in Morocco
+
 ---
 
 <div align="center">
